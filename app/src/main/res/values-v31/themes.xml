@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Android 12+ always shows a system splash before the first frame. Here it is only the paper
+        colour, with no icon, so it flows straight into the app's own intro (ui/intro/LaunchIntro.kt),
+        which draws the icon and animates it, the same way on every Android version.
+    -->
+    <style name="Theme.PintDown" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground">@color/paper</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

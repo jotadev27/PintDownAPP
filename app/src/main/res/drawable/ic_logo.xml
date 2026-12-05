@@ -1,0 +1,11 @@
+<!-- PintDown mark: geometric map pin with a download arrow (same geometry as the web's logo.svg). Tinted by Icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp"
+    android:viewportWidth="32" android:viewportHeight="32">
+    <path android:pathData="M8.56 18.06A9 9 0 1 1 23.44 18.06L16 29Z"
+        android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="2.25"
+        android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M16 8.5v8.5M12.5 13.5 16 17l3.5-3.5"
+        android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="2.25"
+        android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

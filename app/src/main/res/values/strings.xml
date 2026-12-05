@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">PintDown</string>
+    <string name="share_target_label">Save with PintDown</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_title">Save Pinterest images at full size</string>
+    <string name="home_subtitle">Paste a pin link and get the original upload: images as lossless PNG, videos as MP4</string>
+    <string name="paste_placeholder">Paste a pin link</string>
+    <string name="paste_label">Pin link</string>
+    <string name="paste_button">Paste</string>
+    <string name="paste_clear">Clear link</string>
+    <string name="paste_hint">Works with pinterest.com and pin.it links</string>
+    <string name="paste_empty_clipboard">The clipboard is empty. Copy the link from the pin\'s Share button.</string>
+    <string name="get_image">Get pin</string>
+    <string name="getting_image">Getting pin</string>
+    <string name="offline_banner">You\'re offline. Links will work again when the connection is back.</string>
+
+    <!-- Pin card -->
+    <string name="open_on_pinterest">Open on Pinterest</string>
+    <string name="untitled_pin">Untitled pin</string>
+    <string name="pin_image">Pin image</string>
+    <string name="pin_video">Pin video</string>
+    <string name="video_badge">Video</string>
+    <string name="preview_failed">The preview didn\'t load. You can still try the download.</string>
+    <string name="detail_size">Size</string>
+    <string name="detail_source">Source</string>
+    <string name="detail_saves_as">Saves as</string>
+    <string name="detail_length">Length</string>
+    <string name="size_unknown">Shown after saving</string>
+    <string name="source_original">Original upload</string>
+    <string name="source_largest">Largest size available</string>
+    <string name="source_video">Best quality Pinterest offers</string>
+    <string name="saves_as_value">PNG, lossless, metadata removed</string>
+    <string name="saves_as_video">MP4 video</string>
+    <string name="carousel_item">Image %1$d of %2$d</string>
+    <string name="carousel_video">Video %1$d of %2$d</string>
+    <string name="carousel_counter" translatable="false">%1$d/%2$d</string>
+    <string name="size_px" translatable="false">%1$s px</string>
+
+    <!-- Download -->
+    <string name="download">Download</string>
+    <string name="download_preparing">Preparing</string>
+    <string name="download_saving">Saving %1$d%%</string>
+    <string name="download_saving_n">Saving %1$d of %2$d</string>
+    <string name="download_starting">Starting download</string>
+    <string name="download_retry">Try again</string>
+    <string name="download_queued">In queue</string>
+    <string name="download_retrying">Retrying soon</string>
+    <string name="download_waiting_connection">Waiting for connection</string>
+    <string name="download_waiting_wifi">Waiting for Wi-Fi</string>
+    <string name="download_all">Download all (%1$d)</string>
+    <!-- The count is of the total ("3 of 5 saved"), so the wording never changes with it. -->
+    <string name="download_all_progress" tools:ignore="PluralsCandidate">%1$d of %2$d saved</string>
+    <string name="download_cancel_all">Cancel</string>
+    <string name="wifi_only_note">Wi-Fi only is on. Downloads start when you\'re on Wi-Fi.</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <plurals name="history_count">
+        <item quantity="one">%1$d file</item>
+        <item quantity="other">%1$d files</item>
+    </plurals>
+    <string name="history_empty_title">Nothing saved yet</string>
+    <string name="history_empty_text">Images and videos you download appear here, newest first</string>
+    <string name="history_grid">Grid view</string>
+    <string name="history_list">List view</string>
+    <string name="history_more">More options</string>
+    <string name="history_share">Share</string>
+    <string name="history_delete">Delete file</string>
+    <string name="history_open_pin">Open pin</string>
+    <string name="history_cant_open">No app can open this file</string>
+    <string name="history_delete_title">Delete this file?</string>
+    <string name="history_delete_text">It\'s removed from your device. This can\'t be undone.</string>
+    <string name="history_delete_confirm">Delete</string>
+    <string name="history_remove_only">Remove from history</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_language">Language</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Spanish</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_downloads">Downloads</string>
+    <string name="settings_wifi_only">Download only on Wi-Fi</string>
+    <string name="settings_wifi_only_text">Saves mobile data. Downloads wait until you\'re on Wi-Fi.</string>
+    <string name="settings_folder">Saved to</string>
+    <string name="settings_folder_value">Images in Pictures/PintDown (PNG), videos in Movies/PintDown (MP4)</string>
+    <string name="settings_history">History</string>
+    <string name="settings_clear_history">Clear history</string>
+    <string name="settings_clear_history_text">Removes the list only, your files stay on your device</string>
+    <string name="settings_clear_confirm_title">Clear history?</string>
+    <string name="settings_clear_confirm">Clear</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_privacy">No account, no ads, no tracking. PintDown only talks to Pinterest.</string>
+    <string name="settings_disclaimer">PintDown is not affiliated with Pinterest. Save only what you have the right to use and credit the people who made it.</string>
+    <string name="made_by">Made by</string>
+
+    <!-- Errors (same wording as the web app) -->
+    <string name="error_invalid_url">That isn\'t a Pinterest pin link. Copy it from the pin\'s Share button.</string>
+    <string name="error_short_link">This short link doesn\'t open a pin. Paste the full pin link instead.</string>
+    <string name="error_multi_pin_share">Couldn\'t read the pins in this shared link. Open it in Pinterest and share each pin on its own.</string>
+    <string name="error_pin_not_found">This pin is private or was removed.</string>
+    <string name="error_video_pin">Pinterest doesn\'t offer a file for this video yet. Try again later.</string>
+    <string name="error_no_image">Pinterest changed something. Try again later.</string>
+    <string name="error_rate_limited">Pinterest is busy. Try again in a minute.</string>
+    <string name="error_blocked">Pinterest refused the request. Try again later.</string>
+    <string name="error_timeout">Pinterest didn\'t answer in time. Try again.</string>
+    <string name="error_offline">No internet connection. Check it and try again.</string>
+    <string name="error_too_large">This image is too large to process safely on this device.</string>
+    <string name="error_decode">The image file is damaged and can\'t be saved.</string>
+    <string name="error_video_failed">The video couldn\'t be downloaded. Try again later.</string>
+    <string name="error_storage_full">Your device is out of space. Free some up and try again.</string>
+    <string name="error_storage">The file couldn\'t be saved to your gallery. Try again.</string>
+    <string name="error_internal">Something went wrong. Try again.</string>
+
+    <string name="notification_channel">Downloads</string>
+    <string name="notification_saving">Saving to your gallery</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    HTTPS only, system CAs only: a user-installed CA can't intercept the app's traffic.
+    The app itself only talks to Pinterest (www.pinterest.com, pin.it, api.pinterest.com, i.pinimg.com, v1.pinimg.com);
+    that allowlist is enforced in code on every request and redirect (core/pinterest Hosts.kt).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

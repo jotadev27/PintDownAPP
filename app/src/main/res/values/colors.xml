@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same tokens as the web app (src/web/styles/index.css). Compose reads them from ui/theme/Color.kt. -->
+    <color name="launcher_background">#2E6A4F</color>
+    <color name="paper">#FAFAF7</color>
+    <color name="paper_dark">#111110</color>
+</resources>

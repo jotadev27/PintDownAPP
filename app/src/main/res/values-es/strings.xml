@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_target_label">Guardar con PintDown</string>
+
+    <string name="nav_home">Inicio</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <string name="home_title">Guarda imágenes de Pinterest a tamaño completo</string>
+    <string name="home_subtitle">Pega el enlace de un pin y obtén el archivo original: imágenes en PNG sin pérdida, videos en MP4</string>
+    <string name="paste_placeholder">Pega el enlace del pin</string>
+    <string name="paste_label">Enlace del pin</string>
+    <string name="paste_button">Pegar</string>
+    <string name="paste_clear">Borrar enlace</string>
+    <string name="paste_hint">Funciona con enlaces de pinterest.com y pin.it</string>
+    <string name="paste_empty_clipboard">El portapapeles está vacío. Copia el enlace desde el botón Compartir del pin.</string>
+    <string name="get_image">Obtener pin</string>
+    <string name="getting_image">Obteniendo pin</string>
+    <string name="offline_banner">Sin conexión. Los enlaces volverán a funcionar cuando vuelva internet.</string>
+
+    <string name="open_on_pinterest">Abrir en Pinterest</string>
+    <string name="untitled_pin">Pin sin título</string>
+    <string name="pin_image">Imagen del pin</string>
+    <string name="pin_video">Video del pin</string>
+    <string name="video_badge">Video</string>
+    <string name="preview_failed">La vista previa no cargó. Aun así puedes intentar la descarga.</string>
+    <string name="detail_size">Tamaño</string>
+    <string name="detail_source">Origen</string>
+    <string name="detail_saves_as">Se guarda como</string>
+    <string name="detail_length">Duración</string>
+    <string name="size_unknown">Se muestra al guardar</string>
+    <string name="source_original">Imagen original</string>
+    <string name="source_largest">Mayor tamaño disponible</string>
+    <string name="source_video">La mejor calidad que ofrece Pinterest</string>
+    <string name="saves_as_value">PNG, sin pérdida, sin metadatos</string>
+    <string name="saves_as_video">Video MP4</string>
+    <string name="carousel_item">Imagen %1$d de %2$d</string>
+    <string name="carousel_video">Video %1$d de %2$d</string>
+    <string name="download">Descargar</string>
+    <string name="download_preparing">Preparando</string>
+    <string name="download_saving">Guardando %1$d%%</string>
+    <string name="download_saving_n">Guardando %1$d de %2$d</string>
+    <string name="download_starting">Iniciando descarga</string>
+    <string name="download_retry">Reintentar</string>
+    <string name="download_queued">En cola</string>
+    <string name="download_retrying">Reintentando en breve</string>
+    <string name="download_waiting_connection">Esperando conexión</string>
+    <string name="download_waiting_wifi">Esperando Wi-Fi</string>
+    <string name="download_all">Descargar todo (%1$d)</string>
+    <string name="download_all_progress">%1$d de %2$d guardados</string>
+    <string name="download_cancel_all">Cancelar</string>
+    <string name="wifi_only_note">Solo Wi-Fi está activado. Las descargas empiezan cuando estés en Wi-Fi.</string>
+
+    <string name="history_title">Historial</string>
+    <plurals name="history_count">
+        <item quantity="one">%1$d archivo</item>
+        <item quantity="many">%1$d de archivos</item>
+        <item quantity="other">%1$d archivos</item>
+    </plurals>
+    <string name="history_empty_title">Aún no has guardado nada</string>
+    <string name="history_empty_text">Las imágenes y videos que descargues aparecen aquí, los más nuevos primero</string>
+    <string name="history_grid">Vista en cuadrícula</string>
+    <string name="history_list">Vista en lista</string>
+    <string name="history_more">Más opciones</string>
+    <string name="history_share">Compartir</string>
+    <string name="history_delete">Eliminar archivo</string>
+    <string name="history_open_pin">Abrir pin</string>
+    <string name="history_cant_open">Ninguna app puede abrir este archivo</string>
+    <string name="history_delete_title">¿Eliminar este archivo?</string>
+    <string name="history_delete_text">Se borra de tu dispositivo y no se puede deshacer.</string>
+    <string name="history_delete_confirm">Eliminar</string>
+    <string name="history_remove_only">Quitar del historial</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_language">Idioma</string>
+    <string name="language_english">Inglés</string>
+    <string name="language_spanish">Español</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="settings_downloads">Descargas</string>
+    <string name="settings_wifi_only">Descargar solo con Wi-Fi</string>
+    <string name="settings_wifi_only_text">Ahorra datos móviles. Las descargas esperan hasta que estés en Wi-Fi.</string>
+    <string name="settings_folder">Se guarda en</string>
+    <string name="settings_folder_value">Imágenes en Pictures/PintDown (PNG), videos en Movies/PintDown (MP4)</string>
+    <string name="settings_history">Historial</string>
+    <string name="settings_clear_history">Borrar historial</string>
+    <string name="settings_clear_history_text">Solo borra la lista, tus archivos siguen en tu dispositivo</string>
+    <string name="settings_clear_confirm_title">¿Borrar el historial?</string>
+    <string name="settings_clear_confirm">Borrar</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_version">Versión %1$s</string>
+    <string name="settings_privacy">Sin cuenta, sin anuncios, sin rastreo. PintDown solo habla con Pinterest.</string>
+    <string name="settings_disclaimer">PintDown no está afiliado a Pinterest. Guarda solo lo que tengas derecho a usar y da crédito a quienes lo crearon.</string>
+    <string name="made_by">Hecho por</string>
+
+    <string name="error_invalid_url">Eso no es un enlace de un pin de Pinterest. Cópialo desde el botón Compartir del pin.</string>
+    <string name="error_short_link">Este enlace corto no abre un pin. Pega el enlace completo del pin.</string>
+    <string name="error_multi_pin_share">No se pudo leer la lista de pines de este enlace. Ábrelo en Pinterest y comparte cada pin por separado.</string>
+    <string name="error_pin_not_found">Este pin es privado o fue eliminado.</string>
+    <string name="error_video_pin">Pinterest aún no ofrece un archivo para este video. Inténtalo más tarde.</string>
+    <string name="error_no_image">Pinterest cambió algo. Inténtalo más tarde.</string>
+    <string name="error_rate_limited">Pinterest está ocupado. Inténtalo en un minuto.</string>
+    <string name="error_blocked">Pinterest rechazó la solicitud. Inténtalo más tarde.</string>
+    <string name="error_timeout">Pinterest no respondió a tiempo. Inténtalo de nuevo.</string>
+    <string name="error_offline">Sin conexión a internet. Revísala e inténtalo de nuevo.</string>
+    <string name="error_too_large">Esta imagen es demasiado grande para procesarla con seguridad en este dispositivo.</string>
+    <string name="error_decode">El archivo de imagen está dañado y no se puede guardar.</string>
+    <string name="error_video_failed">No se pudo descargar el video. Inténtalo más tarde.</string>
+    <string name="error_storage_full">Tu dispositivo no tiene espacio. Libera algo e inténtalo de nuevo.</string>
+    <string name="error_storage">No se pudo guardar el archivo en tu galería. Inténtalo de nuevo.</string>
+    <string name="error_internal">Algo salió mal. Inténtalo de nuevo.</string>
+
+    <string name="notification_channel">Descargas</string>
+    <string name="notification_saving">Guardando en tu galería</string>
+</resources>
