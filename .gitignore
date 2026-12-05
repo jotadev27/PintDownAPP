@@ -1,0 +1,63 @@
+# ─── Local machine ────────────────────────────────────────────────────────────
+local.properties
+*.keystore
+*.jks
+keystore.properties
+signing.properties
+
+# ─── Gradle / Kotlin ──────────────────────────────────────────────────────────
+.gradle/
+.kotlin/
+build/
+**/build/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+
+# ─── Android build outputs ────────────────────────────────────────────────────
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+/captures/
+.externalNativeBuild/
+.cxx/
+app/release/
+app/debug/
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.fleet/
+
+# ─── Logs, dumps, temp ────────────────────────────────────────────────────────
+*.log
+*.hprof
+*.tmp
+*.swp
+*~
+
+# ─── Tooling installed locally (never commit) ────────────────────────────────
+node_modules/
+
+# ─── macOS / exFAT junk ───────────────────────────────────────────────────────
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ─── Downloaded media and test data (never commit) ───────────────────────────
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.part
+*.ytdl
+
+# ─── Assistants / local agent files ──────────────────────────────────────────
+.claude/
+CLAUDE.local.md
